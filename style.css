@@ -1,0 +1,331 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Arial', sans-serif;
+    background-color: #2b2f35;
+    color: #ffffff;
+}
+
+a{
+    color: white;
+    text-decoration: none;
+}
+
+.Navbar{
+   background-color: #3a3f47;
+    padding: 15px;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.logo{
+    font-size: 35px;
+    font-weight: bold;
+}
+.Navbar ul{
+    list-style: none;
+    display: flex;
+    gap: 50px;
+}
+
+.Navbar ul li a {
+
+    font-size: 20px;
+    border: 2px solid white;
+    padding:  10px;
+    border-radius: 50px;
+   
+
+}
+
+.Navbar ul li a:hover {
+    background-color:#bef0f1;
+    color: black;
+    transition: 0.3s;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    max-width: 500%;
+    margin: 0 40px 0 0;
+}
+
+.info h1{
+
+font-size: 70px;
+color:#bef0f1;
+
+}
+
+.info h2{
+
+  font-size: 35px;
+color:#bef0f1;
+  
+}
+
+
+.info p {
+    font-size: 18px;
+    color:white;
+    margin-top: 20px;
+}
+
+.btn {
+    margin-top: 30px;  
+    display: flex;
+    gap: 20px;
+}
+
+.btn button{
+
+    border: 2px solid white;
+    padding: 15px;
+    font-size: 20px;
+    border-radius: 50px;
+    background-color: transparent;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn button:hover{
+    background-color: #bef0f1;
+    color:black;
+}
+
+section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height:auto;
+    margin-top: 0;
+}
+.home-img img {
+
+    border-radius: 50%;
+    margin-left: 35%;
+    margin-top: 10%;
+}
+
+
+.row{
+display: flex;
+justify-content: space-around;
+align-items: center;
+margin-top: 50px;
+}
+
+
+.container h1{
+    display: flex;
+    justify-content: center;
+    margin-top: 4%;
+    background-color: #3a3f47;
+    padding: 20px; 
+}
+
+
+
+
+.table {
+    margin-left: 25%;
+    margin-right: 20%;
+    width: 60%;
+    border: 2px solid white;
+
+
+}
+
+
+.table td {
+    border: 1px solid rgb(255, 255, 255);
+    padding: 8px;
+    padding: 20px;
+}
+
+.table th {
+   border: 1px solid rgb(255, 255, 255);
+    padding: 8px;
+}
+
+
+.table th {
+    background-color: #3a3f47;
+}
+
+
+
+.footer {
+
+    margin-top: 5%;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #3a3f47;
+
+}
+
+
+.testimonals{
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 20px;
+    margin-top: 50px;
+
+
+}
+
+.card{
+
+    border: 2px solid white;
+    padding: 100px;
+    width: 30%;
+
+}
+
+
+.service-info{
+  display: flex;
+  flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 20px;
+    margin-top: 50px;
+
+
+}
+
+.f-li{
+    list-style: none;
+    font-size: 20px;
+    margin-left: 10%;
+}
+
+
+.f-p{
+    font-size: 18px;
+    line-height: 1.5;
+    color:white;
+    margin-top: 5px;
+}
+
+
+.w-btn{
+   margin-left: 10px;
+    border: 2px solid white;
+    padding: 12px;
+    font-size: 20px;
+    border-radius: 30px;
+    background-color: transparent;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+
+
+}
+.w-btn:hover{
+    background-color: #bef0f1;
+    color:black;
+}
+
+
+
+.w-side-btn{
+
+    position: fixed;
+
+    bottom: 50%;
+    right: 5px;
+   
+    
+}
+
+.w-side-btn button i
+     {
+font-size: 50px;
+background-color: #31d24e;
+color: rgb(115, 155, 83);
+
+
+     }
+
+
+     .g-side-btn{
+  position: fixed;
+
+    bottom: 45%;
+    right: 5px;
+
+     }
+
+
+
+.g-side-btn button i   {
+
+font-size: 45px;
+background-color: #ffffff;
+color: rgb(0, 0, 0);
+
+
+     }
+
+     .copyright input{
+    padding: 15px;
+    border: 2px solid white;
+    border-radius: 30px;
+    margin-top: 20px;
+     }
+
+     .copyright button{
+    padding: 15px;
+    border: 2px solid white;
+    border-radius: 30px;
+    margin-top: 20px;
+    background-color: transparent;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.copyright button:hover{
+    background-color: #bef0f1;
+    color:black;
+}
+
+.pp{
+    display: flex;
+  flex-direction: row;
+  background-color: #3a3f47;
+  padding: 20px;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 20px;
+    margin-top: 50px;
+
+}
+
+.img-con {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-top: 30px;
+}
+.img-con img {
+    width: 95%;
+    height: auto;
+    display: block;
+}
